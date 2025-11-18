@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Account List</title>
+</head>
+<body>
+    <h1>Account List</h1>
+    <ul>
+        {% for account in accounts %}
+            <li>{{ account.student_name|upper }} - {{ account.student_id_number }}</li>
+        {% empty %}
+            <li>No accounts found</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
